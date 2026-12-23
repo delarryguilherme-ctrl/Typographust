@@ -5,6 +5,7 @@ import { useApp } from "@/lib/store";
 import { AxisPanel } from "./AxisPanel";
 import { Dropzone } from "./Dropzone";
 import { FamilyNameField, InspectorPanel } from "./InspectorPanel";
+import { LogoMark } from "./LogoMark";
 import { Preview } from "./Preview";
 
 export function Editor() {
@@ -22,8 +23,8 @@ export function Editor() {
     >
       <header className="flex h-12 shrink-0 items-center gap-3 border-b border-white/6 px-4">
         <div className="flex items-center gap-2.5">
-          <span className="flex h-6 w-6 items-center justify-center rounded-md border border-white/10 bg-white/[0.05] text-[12px] font-semibold">
-            D
+          <span className="flex h-6 w-6 items-center justify-center rounded-md border border-white/10 bg-white/[0.05]">
+            <LogoMark className="h-3.5" />
           </span>
           <span className="whitespace-nowrap text-[13px] font-medium tracking-[-0.01em]">Delarry Typography Editor</span>
         </div>
