@@ -1,6 +1,6 @@
 # From a variable text font to a variable icon system
 
-Two parts. The first records what building the Typographust variable-font editor actually taught
+Two parts. The first records what building Delarry Typography Editor actually taught
 us about writing OpenType binaries by hand — including the mistakes, because the mistakes are the
 expensive part. The second is a build plan for the icon system, written on top of that knowledge.
 

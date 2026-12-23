@@ -29,10 +29,14 @@ jobs:
 
       - run: npm ci
 
+      # Asks Pages where the site is served from: "/<repo>" on github.io, empty on
+      # a custom domain. After changing the domain, re-run this workflow.
+      - uses: actions/configure-pages@v5
+        id: pages
+
       - name: Build static export
-        # Pages serves from /<repo>, so assets need that prefix.
         env:
-          PAGES_BASE_PATH: /${{ github.event.repository.name }}
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
         run: npm run build
 
       - uses: actions/upload-pages-artifact@v3

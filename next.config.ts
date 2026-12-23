@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
 /**
- * GitHub Pages serves the site from /<repo>, so asset URLs need that prefix —
- * but only for that build. Local development and any root-hosted deploy keep
- * their normal paths.
+ * On github.io, Pages serves the site from /<repo>, so asset URLs need that
+ * prefix. On a custom domain the prefix is empty, as it is in local development
+ * and any other root-hosted deploy.
  */
 const basePath = process.env.PAGES_BASE_PATH ?? "";
 

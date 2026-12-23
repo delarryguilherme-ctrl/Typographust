@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Axis — variable font editor",
+  title: "Delarry Typography Editor",
   description:
     "Upload a font or a whole family — TTF, OTF, WOFF, WOFF2, TTC — combine drawn and synthesised masters, add tabular figures, and export a variable font.",
 };
